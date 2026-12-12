@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* Token desain: ganti warna di sini, seluruh situs ikut berubah */
+@theme {
+--font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Warna Aksen Utama (Coral Orange seperti tombol & highlight di contoh) */
+  --color-brand: #f47a44;
+  --color-brand-dark: #d9622e;
+  --color-brand-soft: #fff1eb;
+  /* Warna Aksen Sekunder (Periwinkle Blue seperti kartu & badge di contoh) */
+  --color-accent: #6c7bff;
+  --color-accent-soft: #eef0ff;
+  /* Warna Latar & Teks */
+  --color-cream: #faf8f5;
+  --color-navy: #0b1124;
+  --color-navy-card: #131c36;
+  --color-ink: #0f172a;
+  --color-muted: #64748b;
+}
+
+html {
+scroll-behavior: smooth; /* gulir halus saat menu diklik */
+scroll-padding-top: 5rem; /* judul section tidak tertutup navbar */
+}
+
+body {
+@apply bg-white text-ink antialiased;
+}
